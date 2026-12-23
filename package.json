@@ -1,0 +1,42 @@
+{
+  "name": "edusense",
+  "private": true,
+  "version": "1.0.0",
+  "description": "EduSense — мониторинг поведения студентов и признаков депрессивных состояний по мультимодальным данным: Redux Toolkit, вложенная маршрутизация, ролевой доступ (Assignment 3)",
+  "type": "module",
+  "scripts": {
+    "start": "concurrently -n API,WEB -c blue,green \"npm run api\" \"npm run dev\"",
+    "dev": "vite",
+    "api": "node mock-api/server.cjs",
+    "seed": "node mock-api/generate-db.mjs",
+    "reset-db": "node -e \"require('fs').copyFileSync('mock-api/db.seed.json','mock-api/db.json')\"",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "test": "vitest run",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "2.17.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-redux": "9.3.2",
+    "react-router-dom": "7.18.8"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/jest-dom": "6.10.0",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.15",
+    "@vitejs/plugin-react": "5.2.0",
+    "concurrently": "9.2.5",
+    "eslint": "9.39.5",
+    "eslint-plugin-react-hooks": "5.2.0",
+    "eslint-plugin-react-refresh": "0.4.24",
+    "globals": "16.5.0",
+    "happy-dom": "21.0.4",
+    "json-server": "0.17.4",
+    "vite": "7.3.8",
+    "vitest": "4.1.12"
+  }
+}

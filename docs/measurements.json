@@ -1,0 +1,50 @@
+{
+  "fast_typing": {
+    "sent": 1,
+    "completed": 1,
+    "aborted": 0,
+    "keystrokes": 5,
+    "shown": "Showing 1–11 of 11 students"
+  },
+  "slow_typing": {
+    "sent": 3,
+    "completed": 1,
+    "aborted": 2,
+    "keystrokes": 3,
+    "final_list_matches_query": true,
+    "shown": "Showing 1–15 of 22 students"
+  },
+  "back_to_list": {
+    "sent": 0,
+    "completed": 0,
+    "aborted": 0,
+    "url": "http://localhost:4173/students?q=nur"
+  },
+  "reopen_within_30s": {
+    "sent": 0,
+    "completed": 0,
+    "aborted": 0
+  },
+  "lazy_reports_counselor": [
+    "reports-Dz5GZN4H.js"
+  ],
+  "student_opens_students": {
+    "forbidden_page": true,
+    "students_requests": 0
+  },
+  "student_opens_reports": {
+    "forbidden_page": true,
+    "students_requests": 0,
+    "lazy_chunks_loaded": []
+  },
+  "direct_api_as_student": {
+    "GET /students": 403,
+    "GET /signals?studentId=2": 403,
+    "GET /checkins (all students)": 403,
+    "DELETE /students/1": 403,
+    "GET /users": 403,
+    "GET /me/checkins: other students in answer": 0,
+    "POST /me/checkins with studentId=2: saved for studentId": 1,
+    "GET /students (no token)": 401
+  }
+}

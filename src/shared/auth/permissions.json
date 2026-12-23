@@ -1,0 +1,37 @@
+{
+  "roles": {
+    "admin": {
+      "label": "Administrator",
+      "description": "Runs the system: user accounts and roles, model registry, student records including data erasure on request",
+      "permissions": [
+        "students:read",
+        "students:write",
+        "students:delete",
+        "model:read",
+        "reports:read",
+        "users:manage",
+        "profile:view"
+      ]
+    },
+    "counselor": {
+      "label": "Counselor",
+      "description": "University psychologist or curator (Manager role): monitors risk signals, follows up with students, reads analytics",
+      "permissions": ["students:read", "students:write", "model:read", "reports:read", "profile:view"]
+    },
+    "student": {
+      "label": "Student",
+      "description": "Regular user: fills in weekly well-being check-ins about themselves and manages consent to data processing",
+      "permissions": ["wellbeing:self", "profile:view"]
+    }
+  },
+  "permissions": {
+    "students:read": "View monitored students, their multimodal signals and model predictions",
+    "students:write": "Change a student's support case status",
+    "students:delete": "Erase all data of a student (right to erasure)",
+    "model:read": "View model versions, metrics and feature importance",
+    "reports:read": "View aggregated, de-identified analytics",
+    "users:manage": "View users and change their roles",
+    "wellbeing:self": "Submit and view own well-being check-ins, manage own consent",
+    "profile:view": "View own profile"
+  }
+}
